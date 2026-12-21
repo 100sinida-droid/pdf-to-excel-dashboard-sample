@@ -63,5 +63,5 @@ python3 make_images.py
 | Standard | $95 | PDF 최대 5개 정제 + 수식·정리 (추천) | 3일 |
 | Premium | $199 | 반복 자동화(Google Apps Script / VBA / Python) + 대시보드 | 5일 |
 
-- 차별화 문구: *Former bank IT 10 yrs — I don't just convert PDFs, I make the spreadsheet do the work. Korean/Japanese documents welcome. 100% accuracy-checked.*
+- 차별화 문구: *Former bank IT — I don't just convert PDFs, I make the spreadsheet do the work. Korean/Japanese documents welcome. 100% accuracy-checked.*
 - 전 패키지 구매자 선결제(에스크로) · Fiverr 수수료 20% 차감 후 실수령 $36 / $76 / $159.
